@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "136000193756",
+    "project_id": "electricitybillapp-96127",
+    "storage_bucket": "electricitybillapp-96127.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:136000193756:android:c6047ebd08c2c0bc302019",
+        "android_client_info": {
+          "package_name": "com.example.electricitybillapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCS2DnBYUOryGinKHenXK7UtO8v6pTqy7M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
